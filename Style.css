@@ -1,5 +1,5 @@
 @import url('https://fonts.googleapis.com/css2?family=Ubuntu&display=swap');
-@import url('https://fonts.googleapis.com/css2?family=Varela+Roound&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Varela+Round&display=swap');
 body{
     background-color:antiquewhite ;
 
@@ -33,4 +33,58 @@ nav ul li{
     align-items: center;
     font-weight: bold;
     font-size: 1.3rem;
+}
+.container{
+    min-height: 70vh;
+    background-color: black;
+    color: white;
+    font-family:'Varela Round',sans-serif ;
+    display: flex;
+    width: 70%;
+    margin: 23px auto;
+    border-radius: 12px;
+    padding: 34px;
+    background-image: url('bg.jpg');
+    background-size: cover;
+    background-position: center;
+}
+.bottom{
+   position: sticky;
+    height: 130px;
+    background-color: black;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+   
+}
+.icons{
+    margin-top: 14px;
+}
+.icons i{
+    cursor: pointer;
+}
+#myProgressBar{
+    width: 80vw;
+}
+.songItem{
+    justify-content: space-between;
+    align-items: center;
+    height: 50px;
+    display: flex;
+    width: 80%;
+    background-color: white;
+    color: black;
+    margin: 12px 0;
+    border-radius: 34px;
+
+}
+.songItem img{
+ width: 43px;
+ margin:0 23px;
+ border-radius: 60px;
+}
+.timestamp{
+    margin:0 23px;
 }
